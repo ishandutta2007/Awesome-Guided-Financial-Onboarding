@@ -48,76 +48,76 @@ The global Digital Adoption Platform (DAP) and guided onboarding market is value
 
 ## 🛠️ Open-Source GitHub Projects
 
-- **[n8n (`n8n-io/n8n`)](https://github.com/n8n-io/n8n)** <a href="https://github.com/n8n-io/n8n/stargazers"><img src="https://img.shields.io/github/stars/n8n-io/n8n?style=social&color=white" alt="GitHub stars"/></a>  
+- **[n8n (`n8n-io/n8n`)](https://github.com/n8n-io/n8n)** <a href="https://github.com/n8n-io/n8n/stargazers"><img src="https://img.shields.io/github/stars/n8n-io/n8n?style=social&color=white" alt="GitHub_Stars"/></a>  
   Workflow automation platform for orchestrating backend onboarding webhooks (triggering welcome emails, provisioning sandbox ledgers, and alerting customer success when high-value accounts sign up).
 
-- **[React Hook Form (`react-hook-form/react-hook-form`)](https://github.com/react-hook-form/react-hook-form)** <a href="https://github.com/react-hook-form/react-hook-form/stargazers"><img src="https://img.shields.io/github/stars/react-hook-form/react-hook-form?style=social&color=white" alt="GitHub stars"/></a>  
+- **[React Hook Form (`react-hook-form/react-hook-form`)](https://github.com/react-hook-form/react-hook-form)** <a href="https://github.com/react-hook-form/react-hook-form/stargazers"><img src="https://img.shields.io/github/stars/react-hook-form/react-hook-form?style=social&color=white" alt="GitHub_Stars"/></a>  
   MIT-licensed performant, flexible form validation library ideal for multi-step KYC, bank-linking, and tax-registration onboarding wizards in React.
 
-- **[Chatwoot (`chatwoot/chatwoot`)](https://github.com/chatwoot/chatwoot)** <a href="https://github.com/chatwoot/chatwoot/stargazers"><img src="https://img.shields.io/github/stars/chatwoot/chatwoot?style=social&color=white" alt="GitHub stars"/></a>  
+- **[Chatwoot (`chatwoot/chatwoot`)](https://github.com/chatwoot/chatwoot)** <a href="https://github.com/chatwoot/chatwoot/stargazers"><img src="https://img.shields.io/github/stars/chatwoot/chatwoot?style=social&color=white" alt="GitHub_Stars"/></a>  
   MIT-licensed open-source customer engagement suite providing an embedded live-chat widget and self-serve Help Center portal right alongside interactive onboarding flows.
 
-- **[PostHog (`PostHog/posthog`)](https://github.com/PostHog/posthog)** <a href="https://github.com/PostHog/posthog/stargazers"><img src="https://img.shields.io/github/stars/PostHog/posthog?style=social&color=white" alt="GitHub stars"/></a>  
+- **[PostHog (`PostHog/posthog`)](https://github.com/PostHog/posthog)** <a href="https://github.com/PostHog/posthog/stargazers"><img src="https://img.shields.io/github/stars/PostHog/posthog?style=social&color=white" alt="GitHub_Stars"/></a>  
   MIT / open-core all-in-one product analytics, session replay, feature-flag, and in-app survey platform enabling teams to target onboarding walkthroughs by user cohort and measure activation funnels.
 
-- **[Outline (`outline/outline`)](https://github.com/outline/outline/stargazers)** <a href="https://github.com/outline/outline/stargazers"><img src="https://img.shields.io/github/stars/outline/outline?style=social&color=white" alt="GitHub stars"/></a>  
+- **[Outline (`outline/outline`)](https://github.com/outline/outline/stargazers)** <a href="https://github.com/outline/outline/stargazers"><img src="https://img.shields.io/github/stars/outline/outline?style=social&color=white" alt="GitHub_Stars"/></a>  
   Modern, searchable knowledge base embedded via iframe/API to serve contextual financial help articles during user onboarding.
 
-- **[Novu (`novuhq/novu`)](https://github.com/novuhq/novu)** <a href="https://github.com/novuhq/novu/stargazers"><img src="https://img.shields.io/github/stars/novuhq/novu?style=social&color=white" alt="GitHub stars"/></a>  
+- **[Novu (`novuhq/novu`)](https://github.com/novuhq/novu)** <a href="https://github.com/novuhq/novu/stargazers"><img src="https://img.shields.io/github/stars/novuhq/novu?style=social&color=white" alt="GitHub_Stars"/></a>  
   MIT-licensed notification infrastructure triggering automated email, SMS, and in-app nudges when users stall mid-onboarding.
 
-- **[Floating UI (`floating-ui/floating-ui`)](https://github.com/floating-ui/floating-ui)** <a href="https://github.com/floating-ui/floating-ui/stargazers"><img src="https://img.shields.io/github/stars/floating-ui/floating-ui?style=social&color=white" alt="GitHub stars"/></a>  
+- **[Floating UI (`floating-ui/floating-ui`)](https://github.com/floating-ui/floating-ui)** <a href="https://github.com/floating-ui/floating-ui/stargazers"><img src="https://img.shields.io/github/stars/floating-ui/floating-ui?style=social&color=white" alt="GitHub_Stars"/></a>  
   MIT-licensed foundational positioning engine powering custom tooltips, popovers, guided walkthrough callouts, and interactive onboarding menus across web and React Native apps.
 
-- **[XState (`statelyai/xstate`)](https://github.com/statelyai/xstate)** <a href="https://github.com/statelyai/xstate/stargazers"><img src="https://img.shields.io/github/stars/statelyai/xstate?style=social&color=white" alt="GitHub stars"/></a>  
+- **[XState (`statelyai/xstate`)](https://github.com/statelyai/xstate)** <a href="https://github.com/statelyai/xstate/stargazers"><img src="https://img.shields.io/github/stars/statelyai/xstate?style=social&color=white" alt="GitHub_Stars"/></a>  
   MIT-licensed state-machine and actor library modeling complex, resumable multi-step financial onboarding wizards with branching logic.
 
-- **[Driver.js (`kamranahmedse/driver.js`)](https://github.com/kamranahmedse/driver.js)** <a href="https://github.com/kamranahmedse/driver.js/stargazers"><img src="https://img.shields.io/github/stars/kamranahmedse/driver.js?style=social&color=white" alt="GitHub stars"/></a>  
+- **[Driver.js (`kamranahmedse/driver.js`)](https://github.com/kamranahmedse/driver.js)** <a href="https://github.com/kamranahmedse/driver.js/stargazers"><img src="https://img.shields.io/github/stars/kamranahmedse/driver.js?style=social&color=white" alt="GitHub_Stars"/></a>  
   MIT-licensed ultra-lightweight (~5 KB), zero-dependency TypeScript/JavaScript library for highlighting DOM elements, creating smooth focus-driven financial setup tours, and contextual feature callouts.
 
-- **[Intro.js (`usablica/intro.js`)](https://github.com/usablica/intro.js)** <a href="https://github.com/usablica/intro.js/stargazers"><img src="https://img.shields.io/github/stars/usablica/intro.js?style=social&color=white" alt="GitHub stars"/></a>  
+- **[Intro.js (`usablica/intro.js`)](https://github.com/usablica/intro.js)** <a href="https://github.com/usablica/intro.js/stargazers"><img src="https://img.shields.io/github/stars/usablica/intro.js?style=social&color=white" alt="GitHub_Stars"/></a>  
   AGPL-3.0 / commercial dual-licensed classic lightweight onboarding tour and hint library adding step-by-step walkthroughs and pulsing UI hotspots with minimal setup.
 
-- **[Trigger.dev (`triggerdotdev/trigger.dev`)](https://github.com/triggerdotdev/trigger.dev)** <a href="https://github.com/triggerdotdev/trigger.dev/stargazers"><img src="https://img.shields.io/github/stars/triggerdotdev/trigger.dev?style=social&color=white" alt="GitHub stars"/></a>  
+- **[Trigger.dev (`triggerdotdev/trigger.dev`)](https://github.com/triggerdotdev/trigger.dev)** <a href="https://github.com/triggerdotdev/trigger.dev/stargazers"><img src="https://img.shields.io/github/stars/triggerdotdev/trigger.dev?style=social&color=white" alt="GitHub_Stars"/></a>  
   Open-source background jobs platform for reliable, long-running financial onboarding tasks (bank-feed syncing, KYC document verification, and delayed follow-up reminders).
 
-- **[Shepherd.js (`shepherd-pro/shepherd`)](https://github.com/shepherd-pro/shepherd)** <a href="https://github.com/shepherd-pro/shepherd/stargazers"><img src="https://img.shields.io/github/stars/shepherd-pro/shepherd?style=social&color=white" alt="GitHub stars"/></a>  
+- **[Shepherd.js (`shepherd-pro/shepherd`)](https://github.com/shepherd-pro/shepherd)** <a href="https://github.com/shepherd-pro/shepherd/stargazers"><img src="https://img.shields.io/github/stars/shepherd-pro/shepherd?style=social&color=white" alt="GitHub_Stars"/></a>  
   MIT-licensed highly customizable JavaScript library built on Floating UI guiding users through complex multi-page onboarding tours across React, Vue, Angular, and Ember apps.
 
-- **[Formbricks (`formbricks/formbricks`)](https://github.com/formbricks/formbricks)** <a href="https://github.com/formbricks/formbricks/stargazers"><img src="https://img.shields.io/github/stars/formbricks/formbricks?style=social&color=white" alt="GitHub stars"/></a>  
+- **[Formbricks (`formbricks/formbricks`)](https://github.com/formbricks/formbricks)** <a href="https://github.com/formbricks/formbricks/stargazers"><img src="https://img.shields.io/github/stars/formbricks/formbricks?style=social&color=white" alt="GitHub_Stars"/></a>  
   AGPL-3.0 open-source experience management platform providing no-code in-app micro-surveys, segmented user attribute triggers, and contextual onboarding feedback prompts.
 
-- **[ERPNext & Frappe Setup Wizard (`frappe/frappe`)](https://github.com/frappe/frappe)** <a href="https://github.com/frappe/frappe/stargazers"><img src="https://img.shields.io/github/stars/frappe/frappe?style=social&color=white" alt="GitHub stars"/></a>  
+- **[ERPNext & Frappe Setup Wizard (`frappe/frappe`)](https://github.com/frappe/frappe)** <a href="https://github.com/frappe/frappe/stargazers"><img src="https://img.shields.io/github/stars/frappe/frappe?style=social&color=white" alt="GitHub_Stars"/></a>  
   MIT-licensed metadata-driven framework featuring a built-in interactive Setup Wizard that guides new organizations through fiscal year, currency, chart of accounts, and tax configuration.
 
-- **[Akaunting (`akaunting/akaunting`)](https://github.com/akaunting/akaunting)** <a href="https://github.com/akaunting/akaunting/stargazers"><img src="https://img.shields.io/github/stars/akaunting/akaunting?style=social&color=white" alt="GitHub stars"/></a>  
+- **[Akaunting (`akaunting/akaunting`)](https://github.com/akaunting/akaunting)** <a href="https://github.com/akaunting/akaunting/stargazers"><img src="https://img.shields.io/github/stars/akaunting/akaunting?style=social&color=white" alt="GitHub_Stars"/></a>  
   AGPL-3.0 self-hosted open-source accounting platform featuring a clean multi-step business setup wizard for company profile, currency, tax rates, and financial dashboard onboarding.
 
-- **[GrowthBook (`growthbook/growthbook`)](https://github.com/growthbook/growthbook)** <a href="https://github.com/growthbook/growthbook/stargazers"><img src="https://img.shields.io/github/stars/growthbook/growthbook?style=social&color=white" alt="GitHub stars"/></a>  
+- **[GrowthBook (`growthbook/growthbook`)](https://github.com/growthbook/growthbook)** <a href="https://github.com/growthbook/growthbook/stargazers"><img src="https://img.shields.io/github/stars/growthbook/growthbook?style=social&color=white" alt="GitHub_Stars"/></a>  
   MIT-licensed open-source feature flagging and A/B experimentation platform allowing fintech product teams to test different onboarding checklist orders and measure conversion lift.
 
-- **[React Joyride (`gilbarbara/react-joyride`)](https://github.com/gilbarbara/react-joyride)** <a href="https://github.com/gilbarbara/react-joyride/stargazers"><img src="https://img.shields.io/github/stars/gilbarbara/react-joyride?style=social&color=white" alt="GitHub stars"/></a>  
+- **[React Joyride (`gilbarbara/react-joyride`)](https://github.com/gilbarbara/react-joyride)** <a href="https://github.com/gilbarbara/react-joyride/stargazers"><img src="https://img.shields.io/github/stars/gilbarbara/react-joyride?style=social&color=white" alt="GitHub_Stars"/></a>  
   MIT-licensed leading open-source React component for building interactive product tours, custom step tooltips, beacon hotspots, and controlled multi-step onboarding state machines.
 
-- **[TanStack Form (`TanStack/form`)](https://github.com/TanStack/form)** <a href="https://github.com/TanStack/form/stargazers"><img src="https://img.shields.io/github/stars/TanStack/form?style=social&color=white" alt="GitHub stars"/></a>  
+- **[TanStack Form (`TanStack/form`)](https://github.com/TanStack/form)** <a href="https://github.com/TanStack/form/stargazers"><img src="https://img.shields.io/github/stars/TanStack/form?style=social&color=white" alt="GitHub_Stars"/></a>  
   Type-safe, headless multi-step financial intake form library supporting IBAN/routing validation, tax ID checks, and draft persistence.
 
-- **[SurveyJS (`surveyjs/survey-library`)](https://github.com/surveyjs/survey-library)** <a href="https://github.com/surveyjs/survey-library/stargazers"><img src="https://img.shields.io/github/stars/surveyjs/survey-library?style=social&color=white" alt="GitHub stars"/></a>  
+- **[SurveyJS (`surveyjs/survey-library`)](https://github.com/surveyjs/survey-library)** <a href="https://github.com/surveyjs/survey-library/stargazers"><img src="https://img.shields.io/github/stars/surveyjs/survey-library?style=social&color=white" alt="GitHub_Stars"/></a>  
   MIT-licensed modular JavaScript/React/Vue/Angular multi-step wizard and conditional form library used to build interactive financial risk-profiling and business-setup wizards.
 
-- **[Docassemble (`jhpyle/docassemble`)](https://github.com/jhpyle/docassemble)** <a href="https://github.com/jhpyle/docassemble/stargazers"><img src="https://img.shields.io/github/stars/jhpyle/docassemble?style=social&color=white" alt="GitHub stars"/></a>  
+- **[Docassemble (`jhpyle/docassemble`)](https://github.com/jhpyle/docassemble)** <a href="https://github.com/jhpyle/docassemble/stargazers"><img src="https://img.shields.io/github/stars/jhpyle/docassemble?style=social&color=white" alt="GitHub_Stars"/></a>  
   MIT-licensed open-source guided-interview and decision-tree engine ideal for complex financial, tax, entity-formation, and KYC onboarding questionnaires with branching logic.
 
-- **[TourGuide JS (`sjmc11/tourguide-js`)](https://github.com/sjmc11/tourguide-js)** <a href="https://github.com/sjmc11/tourguide-js/stargazers"><img src="https://img.shields.io/github/stars/sjmc11/tourguide-js?style=social&color=white" alt="GitHub stars"/></a>  
+- **[TourGuide JS (`sjmc11/tourguide-js`)](https://github.com/sjmc11/tourguide-js)** <a href="https://github.com/sjmc11/tourguide-js/stargazers"><img src="https://img.shields.io/github/stars/sjmc11/tourguide-js?style=social&color=white" alt="GitHub_Stars"/></a>  
   MIT-licensed modern, dependency-free JavaScript/TypeScript user tour library featuring localStorage/API step persistence, smooth backdrop cutouts, and framework wrappers.
 
-- **[Ngx-Joyride (`tnicola/ngx-joyride`)](https://github.com/tnicola/ngx-joyride)** <a href="https://github.com/tnicola/ngx-joyride/stargazers"><img src="https://img.shields.io/github/stars/tnicola/ngx-joyride?style=social&color=white" alt="GitHub stars"/></a>  
+- **[Ngx-Joyride (`tnicola/ngx-joyride`)](https://github.com/tnicola/ngx-joyride)** <a href="https://github.com/tnicola/ngx-joyride/stargazers"><img src="https://img.shields.io/github/stars/tnicola/ngx-joyride?style=social&color=white" alt="GitHub_Stars"/></a>  
   MIT-licensed Angular library providing declarative directive-based step tours and customizable onboarding templates for enterprise financial portals.
 
-- **[Angular Shepherd (`shepherd-pro/angular-shepherd`)](https://github.com/shepherd-pro/angular-shepherd)** <a href="https://github.com/shepherd-pro/angular-shepherd/stargazers"><img src="https://img.shields.io/github/stars/shepherd-pro/angular-shepherd?style=social&color=white" alt="GitHub stars"/></a>  
+- **[Angular Shepherd (`shepherd-pro/angular-shepherd`)](https://github.com/shepherd-pro/angular-shepherd)** <a href="https://github.com/shepherd-pro/angular-shepherd/stargazers"><img src="https://img.shields.io/github/stars/shepherd-pro/angular-shepherd?style=social&color=white" alt="GitHub_Stars"/></a>  
   MIT-licensed Angular wrapper for Shepherd.js enabling guided product tours in Angular fintech dashboards.
 
-- **[Vue Tour / V-Onboarding (`fatihsolhan/v-onboarding`)](https://github.com/fatihsolhan/v-onboarding)** <a href="https://github.com/fatihsolhan/v-onboarding/stargazers"><img src="https://img.shields.io/github/stars/fatihsolhan/v-onboarding?style=social&color=white" alt="GitHub stars"/></a>  
+- **[Vue Tour / V-Onboarding (`fatihsolhan/v-onboarding`)](https://github.com/fatihsolhan/v-onboarding)** <a href="https://github.com/fatihsolhan/v-onboarding/stargazers"><img src="https://img.shields.io/github/stars/fatihsolhan/v-onboarding?style=social&color=white" alt="GitHub_Stars"/></a>  
   MIT-licensed modern, customizable Vue 3 onboarding and walkthrough library with custom slot templates, SVG overlay cutouts, and programmatic step navigation.
 
 ## ⭐ Star History
